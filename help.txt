@@ -1,0 +1,38 @@
+#credential
+
+export LEETCODE_SESSION="your_new_leetcode_session_value"
+export LEETCODE_CSRF_TOKEN="your_new_csrftoken_value"
+
+# to copy the failed to pending
+
+cp problem_queue.json problem_queue.backup.json && python3 -c 'import json; p="problem_queue.json"; q=json.load(open(p)); q["pending"].extend(q["failed"]); q["failed"]=[]; json.dump(q, open(p,"w"), indent=2); print("Completed:", len(q["completed"]), "| Pending:", len(q["pending"]), "| Failed:", len(q["failed"]))'
+
+#to run it
+
+python3 kaggle_solver.py https://NEW-URL.trycloudflare.com 2>&1 | tee -a kaggle_solve.log
+
+# to run chat interface
+
+python3 mcp_chat.py https://YOUR-ACTIVE-URL.trycloudflare.com
+
+
+### Windows ###
+
+#to run
+python kaggle_solver.py https://YOUR-ACTIVE-URL.trycloudflare.com *>&1 | Tee-Object -FilePath kaggle_solve.log -Append
+
+#credential
+$env:PYTHONUTF8 = "1"
+$env:LEETCODE_SESSION = "your_leetcode_session_value"
+$env:LEETCODE_CSRF_TOKEN = "your_csrftoken_value"
+
+# .venv 
+
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+
+# to run the chat
+
+python mcp_chat.py https://YOUR-ACTIVE-URL.trycloudflare.com
+
