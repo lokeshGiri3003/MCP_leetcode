@@ -36,3 +36,5 @@ pip install -r requirements.txt
 
 python mcp_chat.py https://YOUR-ACTIVE-URL.trycloudflare.com
 
+
+get me 500 easy problems and run build_problem_queue
