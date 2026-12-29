@@ -66,7 +66,7 @@ sudo apt update && sudo apt install -y git python3 python3-venv python3-pip
 
 ```bash
 cd ~
-git clone https://github.com/<YOUR_USERNAME>/<YOUR_REPO_NAME>.git leetcode-mcp
+git clone https://github.com/lokeshGiri3003/MCP_leetcode leetcode-mcp
 cd leetcode-mcp
 chmod +x startup.sh
 ```
@@ -81,7 +81,7 @@ chmod +x startup.sh
 sudo apt update && sudo apt install -y git python3 python3-venv python3-pip
 
 cd ~
-git clone https://github.com/<YOUR_USERNAME>/<YOUR_REPO_NAME>.git leetcode-mcp
+git clone https://github.com/lokeshGiri3003/MCP_leetcode leetcode-mcp
 cd leetcode-mcp
 chmod +x startup.sh
 ```
